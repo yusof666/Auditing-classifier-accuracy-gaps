@@ -1,0 +1,42 @@
+{
+  "mode": "test",
+  "sha256": "4502b20583469b10d571c104e027d731665a1f91103731886324023f8f8de403",
+  "datasets": 7,
+  "splits": 35,
+  "inherited": 5,
+  "records": 665,
+  "primary": 105,
+  "feasible": 105,
+  "max_W_L": 1.1000000000000003,
+  "all_feasible": 665,
+  "max_gap": 2.1059622667962685e-07,
+  "mixture": 95,
+  "P_gain_over_safer": 0.002036824361449605,
+  "trials_per_method": 2048,
+  "time_seconds": 306.0480787884444,
+  "selection_median": 0.014591319486498833,
+  "main_total_median": 0.07558092195540667,
+  "main_total_max": 0.47451784275472164,
+  "tests": [
+    {
+      "state": "clean",
+      "method": "difference",
+      "wins": 7,
+      "n": 7,
+      "gm": 0.5660326077359954,
+      "p": 0.0078125,
+      "holm": 0.015625,
+      "supported": true
+    },
+    {
+      "state": "shift",
+      "method": "proxy",
+      "wins": 6,
+      "n": 6,
+      "gm": 0.3597472416998507,
+      "p": 0.015625,
+      "holm": 0.015625,
+      "supported": true
+    }
+  ]
+}

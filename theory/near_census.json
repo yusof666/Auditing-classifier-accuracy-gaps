@@ -1,0 +1,283 @@
+{
+  "a_squared": "15/16",
+  "b_squared": "4",
+  "cross_inner_product": "1/2",
+  "cases": [
+    {
+      "k": 2,
+      "t": "1/4",
+      "states": 16,
+      "branches": 64,
+      "max_risk": "13/4",
+      "requested_formula": "11/4",
+      "difference_from_requested": "1/2",
+      "corrected_formula": "13/4",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 2,
+      "t": "4/9",
+      "states": 16,
+      "branches": 64,
+      "max_risk": "19387/4212",
+      "requested_formula": "12731/4212",
+      "difference_from_requested": "128/81",
+      "corrected_formula": "19387/4212",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 2,
+      "t": "1/2",
+      "states": 16,
+      "branches": 64,
+      "max_risk": "21/4",
+      "requested_formula": "13/4",
+      "difference_from_requested": "2",
+      "corrected_formula": "21/4",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 2,
+      "t": "3/4",
+      "states": 16,
+      "branches": 64,
+      "max_risk": "267/28",
+      "requested_formula": "141/28",
+      "difference_from_requested": "9/2",
+      "corrected_formula": "267/28",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 3,
+      "t": "1/4",
+      "states": 32,
+      "branches": 160,
+      "max_risk": "11/4",
+      "requested_formula": "31/12",
+      "difference_from_requested": "1/6",
+      "corrected_formula": "11/4",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 3,
+      "t": "4/9",
+      "states": 32,
+      "branches": 160,
+      "max_risk": "12731/4212",
+      "requested_formula": "31537/12636",
+      "difference_from_requested": "128/243",
+      "corrected_formula": "12731/4212",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 3,
+      "t": "1/2",
+      "states": 32,
+      "branches": 160,
+      "max_risk": "13/4",
+      "requested_formula": "31/12",
+      "difference_from_requested": "2/3",
+      "corrected_formula": "13/4",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 3,
+      "t": "3/4",
+      "states": 32,
+      "branches": 160,
+      "max_risk": "141/28",
+      "requested_formula": "99/28",
+      "difference_from_requested": "3/2",
+      "corrected_formula": "141/28",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 4,
+      "t": "1/4",
+      "states": 64,
+      "branches": 384,
+      "max_risk": "97/36",
+      "requested_formula": "31/12",
+      "difference_from_requested": "1/9",
+      "corrected_formula": "97/36",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 4,
+      "t": "4/9",
+      "states": 64,
+      "branches": 384,
+      "max_risk": "107923/37908",
+      "requested_formula": "31537/12636",
+      "difference_from_requested": "256/729",
+      "corrected_formula": "107923/37908",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 4,
+      "t": "1/2",
+      "states": 64,
+      "branches": 384,
+      "max_risk": "109/36",
+      "requested_formula": "31/12",
+      "difference_from_requested": "4/9",
+      "corrected_formula": "109/36",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 4,
+      "t": "3/4",
+      "states": 64,
+      "branches": 384,
+      "max_risk": "127/28",
+      "requested_formula": "99/28",
+      "difference_from_requested": "1",
+      "corrected_formula": "127/28",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 5,
+      "t": "1/4",
+      "states": 128,
+      "branches": 896,
+      "max_risk": "21/8",
+      "requested_formula": "51/20",
+      "difference_from_requested": "3/40",
+      "corrected_formula": "21/8",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 5,
+      "t": "4/9",
+      "states": 128,
+      "branches": 896,
+      "max_risk": "3689/1404",
+      "requested_formula": "16781/7020",
+      "difference_from_requested": "32/135",
+      "corrected_formula": "3689/1404",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 5,
+      "t": "1/2",
+      "states": 128,
+      "branches": 896,
+      "max_risk": "11/4",
+      "requested_formula": "49/20",
+      "difference_from_requested": "3/10",
+      "corrected_formula": "11/4",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 5,
+      "t": "3/4",
+      "states": 128,
+      "branches": 896,
+      "max_risk": "219/56",
+      "requested_formula": "453/140",
+      "difference_from_requested": "27/40",
+      "corrected_formula": "219/56",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 6,
+      "t": "1/4",
+      "states": 256,
+      "branches": 2048,
+      "max_risk": "261/100",
+      "requested_formula": "51/20",
+      "difference_from_requested": "3/50",
+      "corrected_formula": "261/100",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 6,
+      "t": "4/9",
+      "states": 256,
+      "branches": 2048,
+      "max_risk": "30187/11700",
+      "requested_formula": "16781/7020",
+      "difference_from_requested": "128/675",
+      "corrected_formula": "30187/11700",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 6,
+      "t": "1/2",
+      "states": 256,
+      "branches": 2048,
+      "max_risk": "269/100",
+      "requested_formula": "49/20",
+      "difference_from_requested": "6/25",
+      "corrected_formula": "269/100",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 6,
+      "t": "3/4",
+      "states": 256,
+      "branches": 2048,
+      "max_risk": "2643/700",
+      "requested_formula": "453/140",
+      "difference_from_requested": "27/50",
+      "corrected_formula": "2643/700",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 7,
+      "t": "1/4",
+      "states": 512,
+      "branches": 4608,
+      "max_risk": "31/12",
+      "requested_formula": "71/28",
+      "difference_from_requested": "1/21",
+      "corrected_formula": "31/12",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 7,
+      "t": "4/9",
+      "states": 512,
+      "branches": 4608,
+      "max_risk": "31537/12636",
+      "requested_formula": "69149/29484",
+      "difference_from_requested": "256/1701",
+      "corrected_formula": "31537/12636",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 7,
+      "t": "1/2",
+      "states": 512,
+      "branches": 4608,
+      "max_risk": "31/12",
+      "requested_formula": "67/28",
+      "difference_from_requested": "4/21",
+      "corrected_formula": "31/12",
+      "difference_from_corrected": "0"
+    },
+    {
+      "k": 7,
+      "t": "3/4",
+      "states": 512,
+      "branches": 4608,
+      "max_risk": "99/28",
+      "requested_formula": "87/28",
+      "difference_from_requested": "3/7",
+      "corrected_formula": "99/28",
+      "difference_from_corrected": "0"
+    }
+  ],
+  "minimum": {
+    "precision": 80,
+    "t_bracket": [
+      "0.44746249329093295082032388605343806019193218419943371874853933560725936591774674",
+      "0.44746249329093295082032388605343806019193218419943371874853933560725936591774675"
+    ],
+    "risk": "2.2323721411531221988560993778058202598399918368987633354349327570306273903958885",
+    "risk_over_2a2": "1.1905984752816651727232530014964374719146623130126737788986308037496679415444739",
+    "reference_94_over_81": "1.1604938271604938271604938271604938271604938271604938271604938271604938271604938",
+    "reference_less_than_minimum": true
+  },
+  "limitations": "Finite sign configurations and stated values of k and t only; scalar minimum is a numerical high-precision calculation, not a general optimality proof."
+}

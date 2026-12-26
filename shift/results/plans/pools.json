@@ -1,0 +1,74 @@
+{
+ "gas10": {
+  "B": 195,
+  "N": 3600,
+  "count": 7,
+  "iterations": 31,
+  "n": 1959,
+  "train": 3275,
+  "warnings": []
+ },
+ "gas4": {
+  "B": 6,
+  "N": 161,
+  "count": 7,
+  "iterations": 31,
+  "n": 62,
+  "train": 3275,
+  "warnings": []
+ },
+ "gas5": {
+  "B": 8,
+  "N": 197,
+  "count": 7,
+  "iterations": 31,
+  "n": 83,
+  "train": 3275,
+  "warnings": []
+ },
+ "gas6": {
+  "B": 56,
+  "N": 2300,
+  "count": 7,
+  "iterations": 31,
+  "n": 563,
+  "train": 3275,
+  "warnings": []
+ },
+ "gas7": {
+  "B": 189,
+  "N": 3613,
+  "count": 7,
+  "iterations": 31,
+  "n": 1897,
+  "train": 3275,
+  "warnings": []
+ },
+ "gas8": {
+  "B": 25,
+  "N": 294,
+  "count": 7,
+  "iterations": 31,
+  "n": 255,
+  "train": 3275,
+  "warnings": []
+ },
+ "gas9": {
+  "B": 30,
+  "N": 470,
+  "count": 7,
+  "iterations": 31,
+  "n": 302,
+  "train": 3275,
+  "warnings": []
+ },
+ "har": {
+  "B": 50,
+  "N": 2947,
+  "count": 7,
+  "iterations": 55,
+  "n": 506,
+  "train": 7352,
+  "warnings": []
+ }
+}

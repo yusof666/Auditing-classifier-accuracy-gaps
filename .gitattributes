@@ -1,0 +1,2 @@
+# Preserve the archived bytes on checkout, including the delimiters in the CSVs.
+* -text
